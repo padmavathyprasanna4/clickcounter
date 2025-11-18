@@ -1,0 +1,30 @@
+.click-box {
+  width: 260px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #f8f8f8;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.counter-value {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.click-btn {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.click-btn:hover {
+  background-color: #0056b3;
+}
